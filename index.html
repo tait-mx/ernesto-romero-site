@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ernesto Romero - Sistemas Complejos & Lutería Digital</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;500;700&display=swap');
+        body { font-family: 'Fira Code', monospace; }
+        .glitch-border { border: 1px solid #10b981; box-shadow: 0 0 8px #10b981; }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-200 leading-relaxed">
+
+    <nav class="p-6 border-b border-slate-800 flex justify-between items-center">
+        <span class="text-emerald-500 font-bold tracking-tighter">ERM_GUASP.sys</span>
+        <div class="space-x-4 text-sm">
+            <a href="#proyectos" class="hover:text-emerald-400">/proyectos</a>
+            <a href="#academia" class="hover:text-emerald-400">/academia</a>
+        </div>
+    </nav>
+
+    <header class="max-w-4xl mx-auto py-20 px-6">
+        <h1 class="text-4xl md:text-6xl font-bold mb-4 text-white">
+            Ernesto Romero <span class="text-emerald-500">Mariscal Guasp</span>
+        </h1>
+        <p class="text-xl text-slate-400 mb-8 max-w-2xl">
+            Músico, Artista digital e investigador. Intersección entre la automatización industrial y la lutería digital avanzada.
+        </p>
+        <div class="inline-block glitch-border px-4 py-2 text-emerald-500 text-sm">
+            STATUS: Open for collaborations [Music / Digital Art / Audio Synthesis]
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-6 pb-20 space-y-16">
+        
+        <section id="proyectos">
+            <h2 class="text-2xl font-bold text-emerald-500 mb-6 border-l-4 border-emerald-500 pl-4">Proyectos & Hardware</h2>
+            <div class="grid md:grid-cols-2 gap-6 text-sm">
+                <div class="p-5 border border-slate-800 bg-slate-900/50">
+                    <h3 class="text-white font-bold mb-2">Instrumentos Híbridos (Arduino)</h3>
+                    <p class="text-slate-400">Diseño de interfaces gestuales y mapeo de sensores para el control de síntesis en tiempo real. Performance internacional con el proyecto <strong>Mico Rex</strong>.</p>
+                </div>
+                <div class="p-5 border border-slate-800 bg-slate-900/50">
+                    <h3 class="text-white font-bold mb-2">Ópera Microcontroller</h3>
+                    <p class="text-slate-400">Desarrollo de interfaz y lógica de control para microcontroladores en colaboración con Yurián Zerón.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="academia">
+            <h2 class="text-2xl font-bold text-emerald-500 mb-6 border-l-4 border-emerald-500 pl-4">Trayectoria Técnica</h2>
+            <ul class="space-y-4">
+                <li class="flex items-start">
+                    <span class="text-emerald-500 mr-2">></span>
+                    <div>
+                        <span class="text-white font-bold">Ingeniería:</span> 4 años de experiencia en programación <strong>PLC</strong> y automatización industrial automotriz.
+                    </div>
+                </li>
+                <li class="flex items-start">
+                    <span class="text-emerald-500 mr-2">></span>
+                    <div>
+                        <span class="text-white font-bold">Docencia:</span> Especialista en <strong>SuperCollider</strong>, Live Coding y Sonificación de datos complejos.
+                    </div>
+                </li>
+                <li class="flex items-start">
+                    <span class="text-emerald-500 mr-2">></span>
+                    <div>
+                        <span class="text-white font-bold">Gestión:</span> Curador del Simposio Internacional de Música y Código <strong>/vivo/</strong>.
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-slate-800 p-10 text-center text-xs text-slate-500">
+        <p>Built with minimal HTML/Tailwind. Deployment: 2026_v1.0</p>
+    </footer>
+
+</body>
+</html>
